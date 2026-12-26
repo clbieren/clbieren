@@ -1,0 +1,14 @@
+<svg width="850" height="148" viewBox="0 0 850 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <text x="4" y="24" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1.5">&gt; EXPERIENCE</text>
+  <line x1="158" y1="19" x2="846" y2="19" stroke="#21262d" stroke-width="2" stroke-dasharray="6 6" />
+
+  <rect x="1" y="42" width="848" height="96" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <rect x="20" y="60" width="58" height="58" rx="8" fill="#2c1623" stroke="#db61a2" stroke-width="1" />
+  <text x="49" y="95" text-anchor="middle" fill="#f778ba" font-family="ui-monospace, monospace" font-size="17" font-weight="700">OPS</text>
+
+  <text x="96" y="74" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700">Production Server Infrastructure &amp; Deployment — Erplast</text>
+  <text x="826" y="74" text-anchor="end" fill="#6e7681" font-family="ui-monospace, monospace" font-size="11.5">2025 – 2026</text>
+
+  <text x="96" y="96" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Built Erplast's B2B production infrastructure end to end: Ubuntu 22.04 LTS VDS setup, SSH &amp; OS-level</text>
+  <text x="96" y="114" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">hardening, and zero-downtime child nameserver DNS architecture.</text>
+</svg>

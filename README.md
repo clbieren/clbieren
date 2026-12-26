@@ -14,17 +14,17 @@
 
 <br/><br/>
 
-<img src="./assets/projects.svg" alt="Projects & Infrastructure" width="850" />
-
-<br/>
-
-<a href="https://github.com/clbieren?tab=repositories">
-  <img src="./assets/btn-projects.svg" alt="View all projects" height="38" />
-</a>
+<img src="./assets/experience.svg" alt="Experience - Erplast" width="850" />
 
 <br/><br/>
 
 <img src="./assets/stack.svg" alt="Core Stack & Certifications" width="850" />
+
+<br/><br/>
+
+<a href="https://github.com/clbieren?tab=repositories">
+  <img src="./assets/btn-projects.svg" alt="View all projects" height="38" />
+</a>
 
 <br/><br/>
 
