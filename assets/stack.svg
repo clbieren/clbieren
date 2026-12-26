@@ -1,0 +1,43 @@
+<svg width="850" height="260" viewBox="0 0 850 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Section Header -->
+  <text x="4" y="24" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1.5">&gt; CORE STACK</text>
+  <line x1="158" y1="19" x2="846" y2="19" stroke="#21262d" stroke-width="2" stroke-dasharray="6 6" />
+
+  <!-- Card 1: DevOps & CI/CD -->
+  <rect x="1" y="42" width="200" height="128" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <rect x="18" y="58" width="28" height="3" rx="1.5" fill="#f0883e" />
+  <text x="18" y="82" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">DevOps &amp; CI/CD</text>
+  <text x="18" y="108" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">Docker</text>
+  <text x="18" y="128" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">GitHub Actions</text>
+  <text x="18" y="148" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">Self-Hosted Runners</text>
+
+  <!-- Card 2: Cloud -->
+  <rect x="217" y="42" width="200" height="128" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <rect x="234" y="58" width="28" height="3" rx="1.5" fill="#58a6ff" />
+  <text x="234" y="82" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">Cloud</text>
+  <text x="234" y="108" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">AWS (ECS, Lambda)</text>
+  <text x="234" y="128" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">S3 &amp; SQS</text>
+  <text x="234" y="148" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">DynamoDB</text>
+
+  <!-- Card 3: Backend -->
+  <rect x="433" y="42" width="200" height="128" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <rect x="450" y="58" width="28" height="3" rx="1.5" fill="#3fb950" />
+  <text x="450" y="82" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">Backend</text>
+  <text x="450" y="108" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">Python</text>
+  <text x="450" y="128" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">FastAPI</text>
+  <text x="450" y="148" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">PostgreSQL</text>
+
+  <!-- Card 4: Systems & Linux -->
+  <rect x="649" y="42" width="200" height="128" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <rect x="666" y="58" width="28" height="3" rx="1.5" fill="#e3b341" />
+  <text x="666" y="82" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">Systems &amp; Linux</text>
+  <text x="666" y="108" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">Ubuntu Linux</text>
+  <text x="666" y="128" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">SSH &amp; DNS</text>
+  <text x="666" y="148" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">Bash / Shell</text>
+
+  <!-- Certifications Bar -->
+  <rect x="1" y="186" width="848" height="58" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <text x="22" y="220" fill="#3fb950" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1">CERTS</text>
+  <line x1="78" y1="204" x2="78" y2="226" stroke="#30363d" stroke-width="1" />
+  <text x="96" y="220" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Oracle Cloud Foundations   ·   Google Cloud CI/CD   ·   Cisco Networking &amp; Linux   ·   BTK Python &amp; TensorFlow</text>
+</svg>

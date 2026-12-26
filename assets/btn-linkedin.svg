@@ -1,0 +1,7 @@
+<svg width="178" height="38" viewBox="0 0 178 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.75" y="0.75" width="176.5" height="36.5" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <path d="M29.8 11.2H19.2c-.88 0-1.6.72-1.6 1.6v12.4c0 .88.72 1.6 1.6 1.6h10.6c.88 0 1.6-.72 1.6-1.6V12.8c0-.88-.72-1.6-1.6-1.6Zm-8.1 12.9h-2.1v-6.9h2.1v6.9Zm-1.05-7.85c-.68 0-1.22-.55-1.22-1.22 0-.67.55-1.22 1.22-1.22s1.22.55 1.22 1.22c0 .67-.54 1.22-1.22 1.22Zm8.85 7.85h-2.1v-3.5c0-.84-.02-1.91-1.16-1.91-1.17 0-1.35.91-1.35 1.85v3.56h-2.1v-6.9h2.01v.94h.03c.28-.53.97-1.09 1.99-1.09 2.13 0 2.52 1.4 2.52 3.22v3.83Z" fill="#58a6ff"/>
+  <line x1="42" y1="10" x2="42" y2="28" stroke="#30363d" stroke-width="1"/>
+  <text x="54" y="23.5" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">LinkedIn</text>
+  <text x="111" y="23.5" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">/clbieren</text>
+</svg>
